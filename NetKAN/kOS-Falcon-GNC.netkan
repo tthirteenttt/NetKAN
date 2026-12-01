@@ -1,7 +1,10 @@
 spec_version: v1.4
 identifier: kOS-Falcon-GNC
 name: kOS-Falcon-GNC
-abstract: Autonomous Falcon 9 Block 5 launch, UPEG orbital insertion, and ASDS/RTLS booster recovery GNC suite for RSS/RO/FAR, bundled with clean-room RO/FAR/Waterfall patches for Tundra Exploration and KRE.
+abstract: >-
+  Autonomous Falcon 9 Block 5 launch, UPEG orbital insertion, and ASDS/RTLS
+  booster recovery GNC suite for RSS/RO/FAR, bundled with clean-room
+  RO/FAR/Waterfall patches for Tundra Exploration and KRE.
 author: tthirteenttt
 $kref: '#/ckan/github/tthirteenttt/kOS-Falcon-GNC'
 $vref: '#/ckan/ksp-avc'
